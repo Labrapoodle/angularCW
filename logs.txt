@@ -1,0 +1,114 @@
+0 verbose cli /home/kira/.nvm/versions/node/v18.20.8/bin/node /home/kira/.nvm/versions/node/v18.20.8/bin/npm
+1 info using npm@10.8.2
+2 info using node@v18.20.8
+3 silly config load:file:/home/kira/.nvm/versions/node/v18.20.8/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/kira/Documents/StudyPractice/Front-End/TaskMgr/task-master/.npmrc
+5 silly config load:file:/home/kira/.npmrc
+6 silly config load:file:/home/kira/.nvm/versions/node/v18.20.8/etc/npmrc
+7 verbose title npm install @angular/animations@latest @angular/common@latest @angular/compiler@latest @angular/core@latest @angular/forms@latest @angular/platform-browser@latest @angular/platform-browser-dynamic@latest @angular/router@latest
+8 verbose argv "install" "@angular/animations@latest" "@angular/common@latest" "@angular/compiler@latest" "@angular/core@latest" "@angular/forms@latest" "@angular/platform-browser@latest" "@angular/platform-browser-dynamic@latest" "@angular/router@latest"
+9 verbose logfile logs-max:10 dir:/home/kira/.npm/_logs/2025-12-24T12_17_56_390Z-
+10 verbose logfile /home/kira/.npm/_logs/2025-12-24T12_17_56_390Z-debug-0.log
+11 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+12 silly logfile start cleaning logs, removing 1 files
+13 silly packumentCache corgi:https://registry.npmjs.org/@angular%2fanimations cache-miss
+14 silly packumentCache corgi:https://registry.npmjs.org/@angular%2fcommon cache-miss
+15 silly packumentCache corgi:https://registry.npmjs.org/@angular%2fcompiler cache-miss
+16 silly packumentCache corgi:https://registry.npmjs.org/@angular%2fcore cache-miss
+17 silly packumentCache corgi:https://registry.npmjs.org/@angular%2fforms cache-miss
+18 silly packumentCache corgi:https://registry.npmjs.org/@angular%2fplatform-browser cache-miss
+19 silly packumentCache corgi:https://registry.npmjs.org/@angular%2fplatform-browser-dynamic cache-miss
+20 silly packumentCache corgi:https://registry.npmjs.org/@angular%2frouter cache-miss
+21 silly logfile done cleaning log files
+22 http fetch GET 200 https://registry.npmjs.org/@angular%2fanimations 525ms (cache hit)
+23 silly packumentCache corgi:https://registry.npmjs.org/@angular%2fanimations set size:1073629 disposed:false
+24 http fetch GET 200 https://registry.npmjs.org/@angular%2fforms 1380ms (cache updated)
+25 silly packumentCache corgi:https://registry.npmjs.org/@angular%2fforms set size:undefined disposed:false
+26 http fetch GET 200 https://registry.npmjs.org/@angular%2fcommon 1397ms (cache updated)
+27 silly packumentCache corgi:https://registry.npmjs.org/@angular%2fcommon set size:undefined disposed:false
+28 http fetch GET 200 https://registry.npmjs.org/@angular%2fcompiler 1437ms (cache updated)
+29 silly packumentCache corgi:https://registry.npmjs.org/@angular%2fcompiler set size:undefined disposed:false
+30 http fetch GET 200 https://registry.npmjs.org/@angular%2fcore 1573ms (cache miss)
+31 silly packumentCache corgi:https://registry.npmjs.org/@angular%2fcore set size:undefined disposed:false
+32 http fetch GET 200 https://registry.npmjs.org/@angular%2fplatform-browser 1624ms (cache updated)
+33 silly packumentCache corgi:https://registry.npmjs.org/@angular%2fplatform-browser set size:undefined disposed:false
+34 http fetch GET 200 https://registry.npmjs.org/@angular%2frouter 1642ms (cache updated)
+35 silly packumentCache corgi:https://registry.npmjs.org/@angular%2frouter set size:undefined disposed:false
+36 http fetch GET 200 https://registry.npmjs.org/@angular%2fplatform-browser-dynamic 1793ms (cache updated)
+37 silly packumentCache corgi:https://registry.npmjs.org/@angular%2fplatform-browser-dynamic set size:undefined disposed:false
+38 silly idealTree buildDeps
+39 silly fetch manifest @angular/animations@21.0.6
+40 silly packumentCache full:https://registry.npmjs.org/@angular%2fanimations cache-miss
+41 http fetch GET 200 https://registry.npmjs.org/@angular%2fanimations 16ms (cache hit)
+42 silly packumentCache full:https://registry.npmjs.org/@angular%2fanimations set size:2675385 disposed:false
+43 silly fetch manifest @angular/core@21.0.6
+44 silly packumentCache full:https://registry.npmjs.org/@angular%2fcore cache-miss
+45 http fetch GET 200 https://registry.npmjs.org/@angular%2fcore 30ms (cache hit)
+46 silly packumentCache full:https://registry.npmjs.org/@angular%2fcore set size:2817027 disposed:false
+47 silly fetch manifest @angular/compiler@21.0.6
+48 silly packumentCache full:https://registry.npmjs.org/@angular%2fcompiler cache-miss
+49 http fetch GET 200 https://registry.npmjs.org/@angular%2fcompiler 10ms (cache hit)
+50 silly packumentCache full:https://registry.npmjs.org/@angular%2fcompiler set size:2583611 disposed:false
+51 silly fetch manifest rxjs@~7.8.0
+52 silly packumentCache full:https://registry.npmjs.org/rxjs cache-miss
+53 http fetch GET 200 https://registry.npmjs.org/rxjs 4ms (cache hit)
+54 silly packumentCache full:https://registry.npmjs.org/rxjs set size:980097 disposed:false
+55 silly fetch manifest zone.js@~0.14.0
+56 silly packumentCache full:https://registry.npmjs.org/zone.js cache-miss
+57 http fetch GET 200 https://registry.npmjs.org/zone.js 4ms (cache hit)
+58 silly packumentCache full:https://registry.npmjs.org/zone.js set size:372304 disposed:false
+59 silly fetch manifest zone.js@~0.15.0 || ~0.16.0
+60 silly packumentCache full:https://registry.npmjs.org/zone.js cache-hit
+61 silly fetch manifest @angular/cdk@^17.0.0
+62 silly packumentCache full:https://registry.npmjs.org/@angular%2fcdk cache-miss
+63 http fetch GET 200 https://registry.npmjs.org/@angular%2fcdk 12ms (cache hit)
+64 silly packumentCache full:https://registry.npmjs.org/@angular%2fcdk set size:3465511 disposed:false
+65 silly fetch manifest @angular/common@21.0.6
+66 silly packumentCache full:https://registry.npmjs.org/@angular%2fcommon cache-miss
+67 http fetch GET 200 https://registry.npmjs.org/@angular%2fcommon 30ms (cache hit)
+68 silly packumentCache full:https://registry.npmjs.org/@angular%2fcommon set size:2953658 disposed:false
+69 silly fetch manifest @angular/common@^17.0.0 || ^18.0.0
+70 silly packumentCache full:https://registry.npmjs.org/@angular%2fcommon cache-miss
+71 http fetch GET 200 https://registry.npmjs.org/@angular%2fcommon 17ms (cache hit)
+72 silly packumentCache full:https://registry.npmjs.org/@angular%2fcommon set size:2953658 disposed:false
+73 verbose stack Error: unable to resolve dependency tree
+73 verbose stack     at #failPeerConflict (/home/kira/.nvm/versions/node/v18.20.8/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:1360:25)
+73 verbose stack     at #loadPeerSet (/home/kira/.nvm/versions/node/v18.20.8/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:1326:33)
+73 verbose stack     at async #buildDepStep (/home/kira/.nvm/versions/node/v18.20.8/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:901:11)
+73 verbose stack     at async Arborist.buildIdealTree (/home/kira/.nvm/versions/node/v18.20.8/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:181:7)
+73 verbose stack     at async Promise.all (index 1)
+73 verbose stack     at async Arborist.reify (/home/kira/.nvm/versions/node/v18.20.8/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:131:5)
+73 verbose stack     at async Install.exec (/home/kira/.nvm/versions/node/v18.20.8/lib/node_modules/npm/lib/commands/install.js:150:5)
+73 verbose stack     at async Npm.exec (/home/kira/.nvm/versions/node/v18.20.8/lib/node_modules/npm/lib/npm.js:207:9)
+73 verbose stack     at async module.exports (/home/kira/.nvm/versions/node/v18.20.8/lib/node_modules/npm/lib/cli/entry.js:74:5)
+74 error code ERESOLVE
+75 error ERESOLVE unable to resolve dependency tree
+76 error
+77 error While resolving: task-master@1.0.0
+77 error Found: @angular/common@21.0.6[2m[22m
+77 error [2mnode_modules/@angular/common[22m
+77 error   @angular/common@"21.0.6" from the root project
+77 error
+77 error Could not resolve dependency:
+77 error [95mpeer[39m @angular/common@"^17.0.0 || ^18.0.0" from @angular/cdk@17.3.10[2m[22m
+77 error [2mnode_modules/@angular/cdk[22m
+77 error   @angular/cdk@"^17.0.0" from the root project
+77 error
+77 error Fix the upstream dependency conflict, or retry
+77 error this command with --force or --legacy-peer-deps
+77 error to accept an incorrect (and potentially broken) dependency resolution.
+78 error
+78 error
+78 error For a full report see:
+78 error /home/kira/.npm/_logs/2025-12-24T12_17_56_390Z-eresolve-report.txt
+79 silly unfinished npm timer reify 1766578676854
+80 silly unfinished npm timer reify:loadTrees 1766578676860
+81 silly unfinished npm timer idealTree:buildDeps 1766578679584
+82 silly unfinished npm timer idealTree:#root 1766578679586
+83 verbose cwd /home/kira/Documents/StudyPractice/Front-End/TaskMgr/task-master
+84 verbose os Linux 6.1.0-41-amd64
+85 verbose node v18.20.8
+86 verbose npm  v10.8.2
+87 verbose exit 1
+88 verbose code 1
+89 error A complete log of this run can be found in: /home/kira/.npm/_logs/2025-12-24T12_17_56_390Z-debug-0.log

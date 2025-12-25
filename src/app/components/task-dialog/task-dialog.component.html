@@ -1,0 +1,91 @@
+<h2 mat-dialog-title>{{ data.task ? (canEdit ? 'Редактировать задачу' : 'Просмотр задачи') : 'Новая задача' }}</h2>
+    
+    <mat-dialog-content>
+      <form [formGroup]="taskForm">
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Название</mat-label>
+          <input matInput formControlName="title">
+          <mat-error *ngIf="taskForm.get('title')?.hasError('required')">
+            Название обязательно
+          </mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Описание</mat-label>
+          <textarea matInput formControlName="description" rows="3"></textarea>
+        </mat-form-field>
+
+        <div class="form-row">
+          <mat-form-field appearance="outline">
+            <mat-label>Проект</mat-label>
+            <mat-select formControlName="projectId">
+              <mat-option *ngFor="let project of projects$ | async" [value]="project.id">
+                {{ project.name }}
+              </mat-option>
+            </mat-select>
+          </mat-form-field>
+
+          <mat-form-field appearance="outline">
+            <mat-label>Статус</mat-label>
+            <mat-select formControlName="status">
+              <mat-option value="new">Новая</mat-option>
+              <mat-option value="in-progress">В работе</mat-option>
+              <mat-option value="suspended">Приостановлена</mat-option>
+              <mat-option value="done">Выполнена</mat-option>
+            </mat-select>
+          </mat-form-field>
+        </div>
+
+        <div class="form-row">
+          <mat-form-field appearance="outline">
+            <mat-label>Приоритет</mat-label>
+            <mat-select formControlName="priority">
+              <mat-option value="low">Низкий</mat-option>
+              <mat-option value="medium">Средний</mat-option>
+              <mat-option value="high">Высокий</mat-option>
+              <mat-option value="critical">Критический</mat-option>
+            </mat-select>
+          </mat-form-field>
+
+          <mat-form-field appearance="outline">
+            <mat-label>Исполнитель</mat-label>
+            <mat-select formControlName="assigneeId">
+              <mat-option [value]="null">Не назначен</mat-option>
+              <mat-option *ngFor="let user of users$ | async" [value]="user.id">
+                {{ user.username }} ({{ user.role }})
+              </mat-option>
+            </mat-select>
+          </mat-form-field>
+        </div>
+
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Срок выполнения</mat-label>
+          <input matInput [matDatepicker]="picker" formControlName="dueDate">
+          <mat-datepicker-toggle matSuffix [for]="picker"></mat-datepicker-toggle>
+          <mat-datepicker #picker></mat-datepicker>
+        </mat-form-field>
+        <div *ngIf="!canEdit" class="readonly-message">
+          <mat-icon>visibility</mat-icon>
+          <span>Режим просмотра (только для наблюдателей)</span>
+        </div>
+      </form>
+    </mat-dialog-content>
+    
+    <mat-dialog-actions align="end">
+      <button mat-button (click)="onCancel()">Отмена</button>
+      <button
+        *ngIf="canEdit" 
+        mat-raised-button 
+        color="primary" 
+        (click)="onSave()"
+        [disabled]="taskForm.invalid">
+        {{ data.task ? 'Сохранить' : 'Создать' }}
+      </button>
+      <button 
+        *ngIf="data.task && canEdit"
+        mat-button 
+        color="warn"
+        (click)="onDelete()">
+        Удалить
+      </button>
+    </mat-dialog-actions>

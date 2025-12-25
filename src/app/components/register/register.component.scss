@@ -1,0 +1,39 @@
+.register-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+    
+    .register-card {
+      width: 100%;
+      max-width: 400px;
+      padding: 20px;
+    }
+    
+    .full-width {
+      width: 100%;
+      margin-bottom: 16px;
+    }
+    
+    .error-message {
+      color: #f44336;
+      margin-bottom: 16px;
+      text-align: center;
+    }
+    
+    .success-message {
+      color: #4caf50;
+      margin-bottom: 16px;
+      text-align: center;
+    }
+    
+    .login-link {
+      text-align: center;
+      margin-top: 16px;
+    }
+    
+    mat-spinner {
+      margin: 0 auto;
+    }

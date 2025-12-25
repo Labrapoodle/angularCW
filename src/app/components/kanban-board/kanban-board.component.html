@@ -1,0 +1,64 @@
+<div class="kanban-container">
+      <div class="board-header">
+        <h2>Доска задач</h2>
+        <button mat-raised-button color="primary" (click)="openTaskDialog()">
+          <mat-icon>add</mat-icon> Новая задача
+        </button>
+      </div>
+
+      <div class="filters">
+        <mat-form-field>
+          <mat-label>Проект</mat-label>
+          <mat-select (selectionChange)="onProjectChange($event.value)">
+            <mat-option [value]="null">Все проекты</mat-option>
+            <mat-option *ngFor="let project of projects$ | async" [value]="project.id">
+              {{ project.name }}
+            </mat-option>
+          </mat-select>
+        </mat-form-field>
+      </div>
+
+      <div class="board-columns">
+        <div class="column" *ngFor="let status of statuses">
+          <div class="column-header">
+            <h3>{{ getStatusLabel(status) }}</h3>
+            <span class="task-count">{{ getTasksByStatus(status).length }}</span>
+          </div>
+          
+          <div
+            cdkDropList
+            [id]="status"
+            [cdkDropListData]="getTasksByStatus(status)"
+            [cdkDropListConnectedTo]="getConnectedLists(status)"
+            (cdkDropListDropped)="drop($event)"
+            class="task-list">
+            
+            <div
+              *ngFor="let task of getTasksByStatus(status)"
+              cdkDrag
+              class="task-card"
+              (click)="openTaskDialog(task)">
+              
+              <div class="task-header">
+                <span class="task-id">#{{ task.id }}</span>
+                <span class="task-priority" [class]="'priority-' + task.priority">
+                  {{ getPriorityLabel(task.priority) }}
+                </span>
+              </div>
+              
+              <h4 class="task-title">{{ task.title }}</h4>
+              <p class="task-description">{{ task.description | slice:0:50 }}...</p>
+              
+              <div class="task-footer">
+                <span class="task-date" *ngIf="task.dueDate">
+                  {{ task.dueDate | date:'dd.MM.yyyy' }}
+                </span>
+                <span class="task-assignee" *ngIf="task.assigneeId">
+                  {{ getAssigneeName(task.assigneeId) }}
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
